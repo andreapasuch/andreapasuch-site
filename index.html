@@ -51,23 +51,31 @@
       <!-- archetto -->
       <path d="M132 132 C132 -18 668 -18 668 132" fill="none" stroke="#1f1f1f" stroke-width="18" stroke-linecap="round"/>
       <path d="M132 132 C132 -18 668 -18 668 132" fill="none" stroke="#4d4d4d" stroke-width="4" stroke-linecap="round" transform="translate(0,-4)"/>
-      <!-- padiglioni -->
+      <!-- padiglioni con spugna arancione -->
       <g>
         <ellipse cx="128" cy="130" rx="38" ry="52" fill="#2b2b2b"/>
         <ellipse cx="128" cy="130" rx="38" ry="52" fill="none" stroke="#7d8189" stroke-width="3"/>
-        <ellipse cx="146" cy="130" rx="25" ry="42" fill="#3d3d3d"/>
-        <ellipse cx="146" cy="130" rx="14" ry="26" fill="#262626"/>
+        <ellipse cx="146" cy="130" rx="25" ry="42" fill="#f07d1c"/>
+        <ellipse cx="146" cy="130" rx="14" ry="26" fill="#cf600a"/>
       </g>
       <g>
         <ellipse cx="672" cy="130" rx="38" ry="52" fill="#2b2b2b"/>
         <ellipse cx="672" cy="130" rx="38" ry="52" fill="none" stroke="#7d8189" stroke-width="3"/>
-        <ellipse cx="654" cy="130" rx="25" ry="42" fill="#3d3d3d"/>
-        <ellipse cx="654" cy="130" rx="14" ry="26" fill="#262626"/>
+        <ellipse cx="654" cy="130" rx="25" ry="42" fill="#f07d1c"/>
+        <ellipse cx="654" cy="130" rx="14" ry="26" fill="#cf600a"/>
       </g>
-      <!-- presa sul lettore, spina e cavo -->
-      <circle cx="174" cy="224" r="9" fill="#2a2d32"/>
-      <path d="M118 182 C112 232 176 150 174 202" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"/>
-      <rect x="167" y="198" width="14" height="22" rx="3" fill="#a3a7ad" stroke="#6d7178" stroke-width="2"/>
+      <!-- presa sul lettore -->
+      <circle cx="196" cy="226" r="10" fill="#2a2d32"/>
+      <!-- cavo: esce dal padiglione, si avvolge a spirale sul lato sinistro e finisce nella spina -->
+      <g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M114 182 C108 196 70 190 52 206"/>
+        <ellipse cx="62"  cy="218" rx="26" ry="13" transform="rotate(-18 62 218)"/>
+        <ellipse cx="88"  cy="220" rx="26" ry="13" transform="rotate(-18 88 220)"/>
+        <ellipse cx="114" cy="222" rx="26" ry="13" transform="rotate(-18 114 222)"/>
+        <ellipse cx="140" cy="224" rx="26" ry="13" transform="rotate(-18 140 224)"/>
+        <path d="M156 214 C176 196 196 200 196 202"/>
+      </g>
+      <rect x="189" y="198" width="14" height="22" rx="3" fill="#a3a7ad" stroke="#6d7178" stroke-width="2"/>
     </svg>
   </main>
 </body>

@@ -213,7 +213,7 @@ a { color: inherit; text-decoration: none; }
 .player > * { --p: calc(100cqw / 800); position: absolute; }
 
 .player .p-led {
-  left: calc(var(--p) * 64); top: calc(var(--p) * 33);
+  left: calc(var(--p) * 720); top: calc(var(--p) * 33);
   width: calc(var(--p) * 16); height: calc(var(--p) * 16);
   border-radius: 50%;
   background: #8c2b24;
