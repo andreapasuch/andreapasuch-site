@@ -189,109 +189,56 @@ a { color: inherit; text-decoration: none; }
   .vcard-card { padding: 20px 18px 24px; }
 }
 
-/* ---------- Home: la cassetta dentro un vecchio lettore ---------- */
+/* ---------- Home: la cassetta dentro un boombox ---------- */
 
 .scene {
-  container-type: inline-size;
   position: relative;
-  width: min(100%, 1000px, calc((100vh - 8vmin) * .8));
-  width: min(100%, 1000px, calc((100dvh - 8vmin) * .8));
-  aspect-ratio: 800 / 1000;
+  width: min(100%, 1100px, calc((100vh - 8vmin) * 1.4286));
+  width: min(100%, 1100px, calc((100dvh - 8vmin) * 1.4286));
+  aspect-ratio: 1000 / 700;
 }
 
-.player {
-  container-type: inline-size;
+.boombox {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  filter: drop-shadow(0 1.6% 1.6% rgba(0, 0, 0, .3));
+}
+
+.scene .stage {
   position: absolute;
-  left: 0; right: 0; bottom: 0;
-  aspect-ratio: 800 / 680;
-  border-radius: 6.5% / 7.6%;
-  background: linear-gradient(180deg, #d6d9dd 0%, #b3b7bd 55%, #9c9fa6 100%);
-  border: 2px solid #7a7e85;
-  box-shadow: 0 2.4cqw 5cqw rgba(0, 0, 0, .32), inset 0 .5cqw .8cqw rgba(255, 255, 255, .7);
+  left: 28%;
+  top: 49.3%;
+  width: 44%;
 }
 
-.player > * { --p: calc(100cqw / 800); position: absolute; }
+.scene .cassette { border-radius: calc(var(--u) * 22); }
 
-.player .p-led {
-  left: calc(var(--p) * 720); top: calc(var(--p) * 33);
-  width: calc(var(--p) * 16); height: calc(var(--p) * 16);
-  border-radius: 50%;
-  background: #8c2b24;
-  box-shadow: 0 0 calc(var(--p) * 10) rgba(200, 60, 50, .55), inset 0 0 0 calc(var(--p) * 2) rgba(0, 0, 0, .25);
-}
-
-.player .p-grille {
-  left: calc(var(--p) * 250); top: calc(var(--p) * 28);
-  width: calc(var(--p) * 300); height: calc(var(--p) * 26);
-  background: repeating-linear-gradient(90deg,
-    #5c6067 0 calc(var(--p) * 4), transparent calc(var(--p) * 4) calc(var(--p) * 14));
-  border-radius: calc(var(--p) * 6);
-}
-
-.player .p-window {
-  left: calc(var(--p) * 40); top: calc(var(--p) * 80);
-  width: calc(var(--p) * 720); height: calc(var(--p) * 480);
-  border-radius: calc(var(--p) * 24);
-  background: #121212;
-  box-shadow: inset 0 calc(var(--p) * 6) calc(var(--p) * 14) rgba(0, 0, 0, .75),
-              0 calc(var(--p) * 2) 0 rgba(255, 255, 255, .55);
-}
-
-.player .stage {
-  left: calc(var(--p) * 55); top: calc(var(--p) * 97.5);
-  width: calc(var(--p) * 690);
-}
-
-.player .p-glass {
-  left: calc(var(--p) * 40); top: calc(var(--p) * 80);
-  width: calc(var(--p) * 720); height: calc(var(--p) * 480);
-  border-radius: calc(var(--p) * 24);
+.scene .glass {
+  position: absolute;
+  left: 27.5%; top: 48.4%;
+  width: 45%; height: 42.6%;
+  border-radius: 1.2%/1.7%;
   pointer-events: none;
-  background: linear-gradient(115deg, rgba(255, 255, 255, .17) 0 17%, rgba(255, 255, 255, 0) 17% 100%);
-  box-shadow: inset 0 0 0 calc(var(--p) * 3) rgba(0, 0, 0, .4);
+  background: linear-gradient(115deg, rgba(255, 255, 255, .16) 0 14%, rgba(255, 255, 255, 0) 14% 100%);
 }
 
-.player .p-keys {
-  left: calc(var(--p) * 77); top: calc(var(--p) * 588);
-  width: calc(var(--p) * 646);
-  display: flex; gap: calc(var(--p) * 14);
-}
-.player .p-keys span {
-  flex: 1;
-  height: calc(var(--p) * 56);
-  display: grid; place-items: center;
-  background: linear-gradient(180deg, #3a3a3a, #232323);
-  border-radius: calc(var(--p) * 8);
-  box-shadow: 0 calc(var(--p) * 4) 0 #14161a, inset 0 calc(var(--p) * 2) 0 rgba(255, 255, 255, .12);
-  color: #f2f2f2;
-}
-.player .p-keys svg { width: calc(var(--p) * 28); height: calc(var(--p) * 28); fill: currentColor; }
-.player .p-keys .rec { color: #e4584d; }
-
-/* telefono piccolo: riquadri impilati e testi più grandi */
-@container (max-width: 480px) {
+/* schermi piccoli: riquadri impilati e testi più grandi */
+@container (max-width: 330px) {
   .cassette .phone {
-    top: calc(var(--u) * 238);
+    top: calc(var(--u) * 222);
     width: calc(var(--u) * 524);
-    height: calc(var(--u) * 44);
-    font-size: calc(var(--u) * 38);
+    height: calc(var(--u) * 52);
+    font-size: calc(var(--u) * 46);
   }
   .cassette .mail {
     left: calc(var(--u) * 38);
-    top: calc(var(--u) * 290);
+    top: calc(var(--u) * 282);
     width: calc(var(--u) * 524);
-    height: calc(var(--u) * 38);
-    font-size: calc(var(--u) * 23);
+    height: calc(var(--u) * 46);
+    font-size: calc(var(--u) * 36);
   }
 }
 
 @media (max-width: 520px) {
   body { padding: 3vmin; }
-}
-
-.phones {
-  position: absolute; inset: 0;
-  width: 100%; height: 100%;
-  pointer-events: none;
-  filter: drop-shadow(0 .6cqw .8cqw rgba(0, 0, 0, .35));
 }
