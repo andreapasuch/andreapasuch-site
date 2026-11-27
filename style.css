@@ -1,0 +1,187 @@
+/* andreapasuch.it – stile "cassetta" ripreso dal biglietto da visita */
+:root {
+  --card: #2b2b2b;
+  --ink: #ffffff;
+  --label: #ffffff;
+  --label-ink: #000000;
+  --page: #e6e6e6;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; min-height: 100%; }
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 4vmin;
+  background: var(--page);
+  font-family: Arial, Helvetica, "Liberation Sans", sans-serif;
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ---------- Pagina principale: la cassetta ---------- */
+
+.stage {
+  container-type: inline-size;
+  width: min(100%, 960px);
+}
+
+.cassette {
+  --u: calc(100cqw / 600);          /* 1u = 1px del biglietto originale (600 px di larghezza) */
+  position: relative;
+  width: 100%;
+  aspect-ratio: 600 / 387;
+  background: var(--card);
+  border-radius: calc(var(--u) * 38);
+  box-shadow: 0 1.2cqw 3cqw rgba(0, 0, 0, .28);
+  overflow: hidden;
+}
+
+.cassette > * { position: absolute; }
+
+.cassette .title {
+  left: calc(var(--u) * 38);
+  top: calc(var(--u) * 56);
+  margin: 0;
+  font-size: calc(var(--u) * 49);
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.cassette .tagline {
+  right: calc(var(--u) * 42);
+  top: calc(var(--u) * 86);
+  margin: 0;
+  font-size: calc(var(--u) * 19);
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.cassette .rule {
+  left: calc(var(--u) * 38);
+  right: calc(var(--u) * 42);
+  top: calc(var(--u) * 115);
+  height: calc(var(--u) * 5);
+  background: var(--ink);
+}
+
+.cassette .reel {
+  width: calc(var(--u) * 77);
+  height: calc(var(--u) * 77);
+  top: calc(var(--u) * 131);
+  border-radius: 50%;
+  background: var(--ink);
+}
+.cassette .reel.l { left: calc(var(--u) * 132); }
+.cassette .reel.r { left: calc(var(--u) * 386); }
+
+.cassette .dot {
+  width: calc(var(--u) * 21);
+  height: calc(var(--u) * 21);
+  border-radius: 50%;
+  background: var(--ink);
+}
+.cassette .dot.d1 { left: calc(var(--u) * 138); top: calc(var(--u) * 350); }
+.cassette .dot.d2 { left: calc(var(--u) * 204); top: calc(var(--u) * 340); }
+.cassette .dot.d3 { left: calc(var(--u) * 370); top: calc(var(--u) * 340); }
+.cassette .dot.d4 { left: calc(var(--u) * 429); top: calc(var(--u) * 350); }
+
+.cassette .phone,
+.cassette .info {
+  background: var(--label);
+  color: var(--label-ink);
+  display: flex;
+  align-items: center;
+}
+
+.cassette .phone {
+  left: calc(var(--u) * 38);
+  top: calc(var(--u) * 242);
+  width: calc(var(--u) * 307);
+  height: calc(var(--u) * 41);
+  padding-left: calc(var(--u) * 2);
+  font-family: "Segoe Print", "Bradley Hand", "Chalkboard SE", "Comic Sans MS", "Comic Neue", cursive;
+  font-size: calc(var(--u) * 34);
+  white-space: nowrap;
+  letter-spacing: calc(var(--u) * .5);
+}
+
+.cassette .info {
+  left: calc(var(--u) * 355);
+  top: calc(var(--u) * 242);
+  width: calc(var(--u) * 203);
+  height: calc(var(--u) * 41);
+  padding-left: calc(var(--u) * 5);
+  font-size: calc(var(--u) * 14.5);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.cassette .info a { display: block; white-space: nowrap; }
+
+.cassette a:hover,
+.cassette a:focus-visible { text-decoration: underline; }
+
+/* ---------- Sottopagine vCard ---------- */
+
+.vcard-card {
+  width: min(100%, 460px);
+  background: var(--card);
+  border-radius: 28px;
+  padding: 26px 26px 30px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .28);
+}
+
+.vcard-card .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.vcard-card .brand { margin: 0; font-size: clamp(30px, 9vw, 40px); font-weight: 700; line-height: 1.1; }
+.vcard-card .brand a:hover { text-decoration: underline; }
+.vcard-card .tag { margin: 0; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.vcard-card .rule { height: 4px; background: var(--ink); margin: 8px 0 22px; }
+
+.vcard-card .reels { display: flex; justify-content: space-between; padding: 0 14%; margin-bottom: 22px; }
+.vcard-card .reels span { width: 54px; height: 54px; border-radius: 50%; background: var(--ink); }
+
+/* il riquadro con i dati della vCard */
+.vcard-box {
+  background: var(--label);
+  color: var(--label-ink);
+  padding: 18px 18px 16px;
+  border-radius: 4px;
+}
+.vcard-box h1 { margin: 0 0 2px; font-size: 24px; line-height: 1.15; }
+.vcard-box .role { margin: 0 0 14px; font-size: 14px; color: #333; }
+.vcard-box dl { margin: 12px 0 0; }
+.vcard-box dt { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #555; margin-top: 10px; }
+.vcard-box dd { margin: 1px 0 0; font-size: 17px; word-break: break-word; }
+.vcard-box dd a { text-decoration: underline; text-underline-offset: 2px; }
+
+.add-btn {
+  display: block;
+  margin: 20px 0 0;
+  padding: 15px 18px;
+  background: var(--ink);
+  color: var(--label-ink);
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 4px;
+  border: 3px solid var(--ink);
+}
+.add-btn:hover, .add-btn:focus-visible { background: transparent; color: var(--ink); }
+
+.vcard-card .hint { margin: 14px 2px 0; font-size: 13px; line-height: 1.45; color: #cfcfcf; }
+
+.vcard-card .dots { display: flex; justify-content: space-between; padding: 0 16%; margin-top: 22px; }
+.vcard-card .dots span { width: 14px; height: 14px; border-radius: 50%; background: var(--ink); }
+.vcard-card .dots span:nth-child(odd) { transform: translateY(4px); }
+
+@media (max-width: 380px) {
+  .vcard-card { padding: 20px 18px 24px; }
+}

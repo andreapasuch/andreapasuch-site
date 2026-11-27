@@ -1,0 +1,11 @@
+# Tipo corretto per i file vCard (necessario perché iPhone/Mac propongano "Aggiungi contatto")
+AddType text/vcard .vcf
+AddDefaultCharset UTF-8
+
+# Non mostrare l'elenco dei file nelle cartelle
+Options -Indexes
+
+# Facoltativo: forza HTTPS (togli il # solo se il certificato SSL è attivo su Aruba)
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
