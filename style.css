@@ -194,9 +194,9 @@ a { color: inherit; text-decoration: none; }
 .scene {
   container-type: inline-size;
   position: relative;
-  width: min(100%, 1000px, calc((100vh - 8vmin) * .9302));
-  width: min(100%, 1000px, calc((100dvh - 8vmin) * .9302));
-  aspect-ratio: 800 / 860;
+  width: min(100%, 1000px, calc((100vh - 8vmin) * .8));
+  width: min(100%, 1000px, calc((100dvh - 8vmin) * .8));
+  aspect-ratio: 800 / 1000;
 }
 
 .player {
