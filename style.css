@@ -25,112 +25,114 @@ body {
 
 a { color: inherit; text-decoration: none; }
 
-/* ---------- Pagina principale: la cassetta ---------- */
+/* ---------- Pagina principale ---------- */
 
-.stage { container-type: inline-size; }
-
-.cassette {
-  --u: calc(100cqw / 600);          /* 1u = 1px del biglietto originale (600 px di larghezza) */
-  position: relative;
-  width: 100%;
-  aspect-ratio: 600 / 387;
+body.home {
+  display: block;
+  padding: 0;
   background: var(--card);
-  border-radius: calc(var(--u) * 38);
-  overflow: hidden;
 }
 
-.cassette > * { position: absolute; }
+.home-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: clamp(20px, min(6vw, 6vh), 72px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(24px, 5vw, 48px);
+}
 
-.cassette .title {
-  left: calc(var(--u) * 38);
-  top: calc(var(--u) * 56);
+.home-page .title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+.home-page h1 {
   margin: 0;
-  font-size: calc(var(--u) * 49);
+  font-size: clamp(44px, min(11.5vw, 12vh), 112px);
   font-weight: 700;
-  line-height: 1.2;
-  white-space: nowrap;
+  line-height: 1.05;
 }
-
-.cassette .tagline {
-  right: calc(var(--u) * 42);
-  top: calc(var(--u) * 86);
-  margin: 0;
-  font-size: calc(var(--u) * 19);
+.home-page .tagline {
+  margin: 0 0 .5em;
+  font-size: clamp(16px, 2.8vw, 28px);
   font-weight: 700;
-  line-height: 1.2;
-  white-space: nowrap;
 }
-
-.cassette .rule {
-  left: calc(var(--u) * 38);
-  right: calc(var(--u) * 42);
-  top: calc(var(--u) * 115);
-  height: calc(var(--u) * 5);
+.home-page .rule {
+  height: clamp(4px, .9vw, 9px);
   background: var(--ink);
+  margin-top: .1em;
 }
 
-.cassette .reel {
-  width: calc(var(--u) * 77);
-  height: calc(var(--u) * 77);
-  top: calc(var(--u) * 131);
-  border-radius: 50%;
-  background: var(--ink);
-}
-.cassette .reel.l { left: calc(var(--u) * 132); }
-.cassette .reel.r { left: calc(var(--u) * 386); }
-
-.cassette .dot {
-  width: calc(var(--u) * 21);
-  height: calc(var(--u) * 21);
-  border-radius: 50%;
-  background: var(--ink);
-}
-.cassette .dot.d1 { left: calc(var(--u) * 138); top: calc(var(--u) * 350); }
-.cassette .dot.d2 { left: calc(var(--u) * 204); top: calc(var(--u) * 340); }
-.cassette .dot.d3 { left: calc(var(--u) * 370); top: calc(var(--u) * 340); }
-.cassette .dot.d4 { left: calc(var(--u) * 429); top: calc(var(--u) * 350); }
-
-.cassette .phone,
-.cassette .mail {
-  background: var(--label);
-  color: var(--label-ink);
+/* i due fori grandi della cassetta */
+.home-page .reels {
+  flex: 1;
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(8px, 9vw, 150px);
 }
-
-.cassette .phone {
-  left: calc(var(--u) * 38);
-  top: calc(var(--u) * 242);
-  width: calc(var(--u) * 262);
-  height: calc(var(--u) * 41);
-  padding-left: calc(var(--u) * 2);
-  font-family: "Segoe Print", "Bradley Hand", "Chalkboard SE", "Comic Sans MS", "Comic Neue", cursive;
-  font-size: calc(var(--u) * 30);
-  white-space: nowrap;
-}
-
-.cassette .mail {
-  left: calc(var(--u) * 310);
-  top: calc(var(--u) * 242);
-  width: calc(var(--u) * 248);
-  height: calc(var(--u) * 41);
-  padding-left: calc(var(--u) * 8);
-  font-size: calc(var(--u) * 17);
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-/* nastro che collega le due ruote */
-.cassette .tape {
-  left: calc(var(--u) * 209);
-  width: calc(var(--u) * 177);
-  top: calc(var(--u) * 168);
-  height: calc(var(--u) * 3);
+.home-page .reels span {
+  width: clamp(88px, min(25vw, 27vh), 240px);
+  aspect-ratio: 1;
+  border-radius: 50%;
   background: var(--ink);
 }
 
-.cassette a:hover,
-.cassette a:focus-visible { text-decoration: underline; }
+/* etichette bianche con i contatti */
+.home-page .contacts {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: clamp(10px, 2vw, 20px);
+}
+.home-page .label {
+  background: var(--label);
+  color: var(--label-ink);
+  padding: .3em .55em;
+  white-space: nowrap;
+}
+.home-page .label:hover,
+.home-page .label:focus-visible { text-decoration: underline; }
+.home-page .phone {
+  flex: 1.15 1 0;
+  font-family: "Segoe Print", "Bradley Hand", "Chalkboard SE", "Comic Sans MS", "Comic Neue", cursive;
+  font-size: clamp(26px, min(6.2vw, 6.5vh), 58px);
+  letter-spacing: .02em;
+}
+.home-page .mail {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  font-size: clamp(15px, min(2.6vw, 3vh), 30px);
+  font-weight: 700;
+}
+@media (max-width: 640px) {
+  .home-page .contacts { flex-direction: column; }
+  .home-page .mail { font-size: clamp(15px, 5vw, 22px); flex: none; }
+  .home-page .phone { flex: none; }
+}
+
+/* i quattro fori piccoli */
+.home-page .dots {
+  display: flex;
+  justify-content: center;
+  gap: clamp(44px, 20vw, 260px);
+  padding-top: 8px;
+}
+.home-page .dots div { display: flex; gap: clamp(18px, 4.5vw, 60px); }
+.home-page .dots span {
+  width: clamp(14px, 2.8vw, 26px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.home-page .dots div:first-child span:first-child,
+.home-page .dots div:last-child span:last-child { transform: translateY(.9em); }
 
 /* ---------- Sottopagine vCard ---------- */
 
@@ -189,56 +191,3 @@ a { color: inherit; text-decoration: none; }
   .vcard-card { padding: 20px 18px 24px; }
 }
 
-/* ---------- Home: la cassetta dentro un boombox ---------- */
-
-.scene {
-  position: relative;
-  width: min(100%, 1100px, calc((100vh - 8vmin) * 1.4286));
-  width: min(100%, 1100px, calc((100dvh - 8vmin) * 1.4286));
-  aspect-ratio: 1000 / 700;
-}
-
-.boombox {
-  position: absolute; inset: 0;
-  width: 100%; height: 100%;
-  filter: drop-shadow(0 1.6% 1.6% rgba(0, 0, 0, .3));
-}
-
-.scene .stage {
-  position: absolute;
-  left: 28%;
-  top: 49.3%;
-  width: 44%;
-}
-
-.scene .cassette { border-radius: calc(var(--u) * 22); }
-
-.scene .glass {
-  position: absolute;
-  left: 27.5%; top: 48.4%;
-  width: 45%; height: 42.6%;
-  border-radius: 1.2%/1.7%;
-  pointer-events: none;
-  background: linear-gradient(115deg, rgba(255, 255, 255, .16) 0 14%, rgba(255, 255, 255, 0) 14% 100%);
-}
-
-/* schermi piccoli: riquadri impilati e testi più grandi */
-@container (max-width: 330px) {
-  .cassette .phone {
-    top: calc(var(--u) * 222);
-    width: calc(var(--u) * 524);
-    height: calc(var(--u) * 52);
-    font-size: calc(var(--u) * 46);
-  }
-  .cassette .mail {
-    left: calc(var(--u) * 38);
-    top: calc(var(--u) * 282);
-    width: calc(var(--u) * 524);
-    height: calc(var(--u) * 46);
-    font-size: calc(var(--u) * 36);
-  }
-}
-
-@media (max-width: 520px) {
-  body { padding: 3vmin; }
-}
