@@ -10,7 +10,8 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="player">
+  <main class="scene">
+  <div class="player">
     <span class="p-led" aria-hidden="true"></span>
     <div class="p-grille" aria-hidden="true"></div>
     <div class="p-window" aria-hidden="true"></div>
@@ -44,6 +45,30 @@
       <span><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12"/></svg></span>
       <span class="rec"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/></svg></span>
     </div>
+  </div>
+
+    <svg class="phones" viewBox="0 0 800 860" aria-hidden="true">
+      <!-- archetto -->
+      <path d="M132 132 C132 -18 668 -18 668 132" fill="none" stroke="#1f1f1f" stroke-width="18" stroke-linecap="round"/>
+      <path d="M132 132 C132 -18 668 -18 668 132" fill="none" stroke="#4d4d4d" stroke-width="4" stroke-linecap="round" transform="translate(0,-4)"/>
+      <!-- padiglioni -->
+      <g>
+        <ellipse cx="128" cy="130" rx="38" ry="52" fill="#2b2b2b"/>
+        <ellipse cx="128" cy="130" rx="38" ry="52" fill="none" stroke="#7d8189" stroke-width="3"/>
+        <ellipse cx="146" cy="130" rx="25" ry="42" fill="#3d3d3d"/>
+        <ellipse cx="146" cy="130" rx="14" ry="26" fill="#262626"/>
+      </g>
+      <g>
+        <ellipse cx="672" cy="130" rx="38" ry="52" fill="#2b2b2b"/>
+        <ellipse cx="672" cy="130" rx="38" ry="52" fill="none" stroke="#7d8189" stroke-width="3"/>
+        <ellipse cx="654" cy="130" rx="25" ry="42" fill="#3d3d3d"/>
+        <ellipse cx="654" cy="130" rx="14" ry="26" fill="#262626"/>
+      </g>
+      <!-- presa sul lettore, spina e cavo -->
+      <circle cx="174" cy="224" r="9" fill="#2a2d32"/>
+      <path d="M118 182 C112 232 176 150 174 202" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"/>
+      <rect x="167" y="198" width="14" height="22" rx="3" fill="#a3a7ad" stroke="#6d7178" stroke-width="2"/>
+    </svg>
   </main>
 </body>
 </html>
