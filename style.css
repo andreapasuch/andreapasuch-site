@@ -95,7 +95,7 @@ a { color: inherit; text-decoration: none; }
 .cassette .dot.d4 { left: calc(var(--u) * 429); top: calc(var(--u) * 350); }
 
 .cassette .phone,
-.cassette .info {
+.cassette .mail {
   background: var(--label);
   color: var(--label-ink);
   display: flex;
@@ -105,26 +105,33 @@ a { color: inherit; text-decoration: none; }
 .cassette .phone {
   left: calc(var(--u) * 38);
   top: calc(var(--u) * 242);
-  width: calc(var(--u) * 307);
+  width: calc(var(--u) * 262);
   height: calc(var(--u) * 41);
   padding-left: calc(var(--u) * 2);
   font-family: "Segoe Print", "Bradley Hand", "Chalkboard SE", "Comic Sans MS", "Comic Neue", cursive;
-  font-size: calc(var(--u) * 34);
+  font-size: calc(var(--u) * 30);
   white-space: nowrap;
-  letter-spacing: calc(var(--u) * .5);
 }
 
-.cassette .info {
-  left: calc(var(--u) * 355);
+.cassette .mail {
+  left: calc(var(--u) * 310);
   top: calc(var(--u) * 242);
-  width: calc(var(--u) * 203);
+  width: calc(var(--u) * 248);
   height: calc(var(--u) * 41);
-  padding-left: calc(var(--u) * 5);
-  font-size: calc(var(--u) * 14.5);
+  padding-left: calc(var(--u) * 8);
+  font-size: calc(var(--u) * 17);
   font-weight: 700;
-  line-height: 1.25;
+  white-space: nowrap;
 }
-.cassette .info a { display: block; white-space: nowrap; }
+
+/* nastro che collega le due ruote */
+.cassette .tape {
+  left: calc(var(--u) * 209);
+  width: calc(var(--u) * 177);
+  top: calc(var(--u) * 168);
+  height: calc(var(--u) * 3);
+  background: var(--ink);
+}
 
 .cassette a:hover,
 .cassette a:focus-visible { text-decoration: underline; }
