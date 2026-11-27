@@ -2,14 +2,25 @@
   "base_url": "https://www.andreapasuch.it",
   "contacts": [
     {
-      "slug": "andrea",
+      "slug": "personale",
       "first_name": "Andrea",
       "last_name": "Pasuch",
       "org": "",
       "title": "",
       "phone": "+393204398176",
-      "email": "info@andreapasuch.it",
+      "email": "andreapasuch@gmail.com",
       "url": "https://www.andreapasuch.it",
+      "note": ""
+    },
+    {
+      "slug": "lavoro",
+      "first_name": "Andrea",
+      "last_name": "Pasuch",
+      "org": "Stone Balloons",
+      "title": "Chief Operating Officer",
+      "phone": "+393204398176",
+      "email": "andrea.pasuch@stoneballoons.com",
+      "url": "https://www.stoneballoons.com",
       "note": ""
     }
   ]
