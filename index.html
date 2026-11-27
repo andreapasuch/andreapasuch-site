@@ -10,24 +10,39 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="stage">
-    <div class="cassette">
-      <h1 class="title">Mr Pasuch</h1>
-      <p class="tagline">I solve problems</p>
-      <div class="rule"></div>
+  <main class="player">
+    <span class="p-led" aria-hidden="true"></span>
+    <div class="p-grille" aria-hidden="true"></div>
+    <div class="p-window" aria-hidden="true"></div>
 
-      <div class="reel l"></div>
-      <div class="reel r"></div>
+    <div class="stage">
+      <div class="cassette">
+        <h1 class="title">Mr Pasuch</h1>
+        <p class="tagline">I solve problems</p>
+        <div class="rule"></div>
 
-      <div class="tape"></div>
+        <div class="reel l"></div>
+        <div class="reel r"></div>
+        <div class="tape"></div>
 
-      <a class="phone" href="tel:+393204398176">+39 320 4398176</a>
-      <a class="mail" href="mailto:andreapasuch@gmail.com">andreapasuch@gmail.com</a>
+        <a class="phone" href="tel:+393204398176">+39 320 4398176</a>
+        <a class="mail" href="mailto:andreapasuch@gmail.com">andreapasuch@gmail.com</a>
 
-      <div class="dot d1"></div>
-      <div class="dot d2"></div>
-      <div class="dot d3"></div>
-      <div class="dot d4"></div>
+        <div class="dot d1"></div>
+        <div class="dot d2"></div>
+        <div class="dot d3"></div>
+        <div class="dot d4"></div>
+      </div>
+    </div>
+
+    <div class="p-glass" aria-hidden="true"></div>
+
+    <div class="p-keys" aria-hidden="true">
+      <span><svg viewBox="0 0 24 24"><path d="M12 6v12l-8-6zM21 6v12l-8-6z"/></svg></span>
+      <span><svg viewBox="0 0 24 24"><path d="M7 5v14l12-7z"/></svg></span>
+      <span><svg viewBox="0 0 24 24"><path d="M3 6v12l8-6zM12 6v12l8-6z"/></svg></span>
+      <span><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12"/></svg></span>
+      <span class="rec"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/></svg></span>
     </div>
   </main>
 </body>
