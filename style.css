@@ -42,7 +42,7 @@ body.home {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: clamp(24px, 5vw, 48px);
+  gap: clamp(10px, min(5vw, 3.5vh), 48px);
 }
 
 .home-page .title-row {
@@ -71,14 +71,16 @@ body.home {
 
 /* i due fori grandi della cassetta */
 .home-page .reels {
-  flex: 1;
+  flex: 1 1 0;
+  min-height: 84px;
+  container-type: size;              /* i cerchi usano solo lo spazio che resta */
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 0 clamp(8px, 9vw, 150px);
 }
 .home-page .reels span {
-  width: clamp(88px, min(25vw, 27vh), 240px);
+  width: min(32cqw, 96cqh);
   aspect-ratio: 1;
   border-radius: 50%;
   background: var(--ink);
@@ -122,7 +124,7 @@ body.home {
   display: flex;
   justify-content: center;
   gap: clamp(44px, 20vw, 260px);
-  padding-top: 8px;
+  padding-top: min(8px, 1vh);
 }
 .home-page .dots div { display: flex; gap: clamp(18px, 4.5vw, 60px); }
 .home-page .dots span {
